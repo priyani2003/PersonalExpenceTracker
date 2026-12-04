@@ -1,56 +1,85 @@
-# Welcome to your Expo app 👋
+# Personal Expense Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 1. Project Description
 
-## Get started
+Personal Expense Tracker is a mobile application developed to manage daily expenses. Users can add, view, edit, and delete their expenses. They can also search expenses by title and filter them by category.
 
-1. Install dependencies
+The application helps users track their daily spending easily.
+
+## 2. Main Features
+
+- Add new expenses.
+- View all expenses.
+- Edit existing expenses.
+- Delete expenses.
+- Search expenses by title.
+- Filter expenses by category.
+- Calculate and display the total amount spent.
+- Store expense details using an SQLite database.
+
+## 3. Technologies Used
+
+- React Native
+- Expo
+- TypeScript
+- SQLite Database
+- Expo Router
+
+## 4. Expense Categories
+
+The application includes the following categories:
+
+- Food
+- Transport
+- Bills
+- Other
+
+## 5. How to Run the Project
+
+1. Download or clone the project from GitHub.
+2. Open the project folder in Visual Studio Code.
+3. Open the terminal.
+4. Install the required packages:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+5. Start the application:
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+6. Scan the QR code using Expo Go on your mobile phone.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 6. Output Screenshots
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+The `Output_Screens` folder contains eight screenshots of the application.
 
-## Get a fresh project
+The screenshots show the following functions:
 
-When you're ready, run:
+1. Initial screen.
+2. Add the first expense.
+3. Add the second expense.
+4. Filter expenses by Food.
+5. Filter expenses by Transport.
+6. Filter expenses by Bills.
+7. Edit an existing expense.
+8. View the updated expense.
 
-```bash
-npm run reset-project
-```
+## 7. What I Learned
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Through this practical, I learned how to:
 
-### Other setup steps
+- Create a mobile application using React Native and Expo.
+- Design a simple and user-friendly mobile interface.
+- Use React Native components such as View, Text, TextInput, and TouchableOpacity.
+- Add, edit, and delete expense details.
+- Use SQLite to store and manage data.
+- Search expenses by title.
+- Filter expenses by category.
+- Calculate the total expenses.
+- Test a mobile application using Expo Go.
+- Understand the basic process of mobile application development.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
